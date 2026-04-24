@@ -85,9 +85,11 @@ const ScheduleSection = () => {
           <h3 className="font-display text-xl italic text-foreground mb-3">
             Dress Code & Colour Theme
           </h3>
+          <p className="text-muted-foreground font-body leading-relaxed max-w-xl mx-auto mb-4">
+            We'd love for our guests to dress in semi-formal / cocktail attire.
+          </p>
           <p className="text-muted-foreground font-body leading-relaxed max-w-xl mx-auto mb-6">
-            We'd love for our guests to dress in semi-formal / cocktail attire. Our colour
-            palette is inspired by nature — soft sage greens with hints of blush pink.
+            Our colour palette is inspired by nature — soft sage greens with hints of blush pink.
           </p>
           <div className="flex items-center justify-center gap-3">
             <div className="w-10 h-10 rounded-full bg-sage border border-border" title="Sage" />
