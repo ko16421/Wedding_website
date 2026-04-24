@@ -40,10 +40,10 @@ const VenueSection = () => {
             </div>
             <h3 className="font-display text-2xl italic text-foreground mb-2">Ceremony</h3>
             <p className="text-muted-foreground font-body leading-relaxed">
-              The Rose Garden<br />
-              Highfield Manor<br />
-              Willow Lane, Oxfordshire<br />
-              OX7 3EP
+              York House<br />
+              Richmond Road<br />
+              Twickenham<br />
+              TW1 3AA
             </p>
             <p className="mt-4 text-sm text-primary font-body tracking-wide">2:00 PM</p>
           </motion.div>
@@ -59,11 +59,11 @@ const VenueSection = () => {
               <MapPin className="w-5 h-5 text-primary" />
             </div>
             <h3 className="font-display text-2xl italic text-foreground mb-2">Reception</h3>
-            <p className="text-muted-foreground font-body leading-relaxed">
-              The Orangery<br />
-              Highfield Manor<br />
-              Willow Lane, Oxfordshire<br />
-              OX7 3EP
+            <p className="text-muted-foreground font-body leading-relaxed italic">
+              Reception venue<br />
+              to be confirmed<br />
+              <span className="not-italic">&nbsp;</span><br />
+              <span className="not-italic">&nbsp;</span>
             </p>
             <p className="mt-4 text-sm text-primary font-body tracking-wide">4:30 PM onwards</p>
           </motion.div>
