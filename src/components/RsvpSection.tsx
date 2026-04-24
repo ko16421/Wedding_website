@@ -42,7 +42,7 @@ const RsvpSection = () => {
         >
           <h2 className="text-4xl md:text-5xl font-display italic text-foreground mb-4">RSVP</h2>
           <p className="text-muted-foreground font-body tracking-wide">
-            Kindly respond by 1st May 2025
+            Kindly respond by 1st May 2026
           </p>
         </motion.div>
 
