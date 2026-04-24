@@ -30,7 +30,7 @@ const RsvpSection = () => {
     setFormData((prev) => ({ ...prev, [field]: value }));
 
   return (
-    <section id="rsvp" className="py-24 px-4">
+    <section id="rsvp" className="px-4 py-[2px]">
       <div className="container mx-auto max-w-2xl">
         <SectionDivider />
         <motion.div

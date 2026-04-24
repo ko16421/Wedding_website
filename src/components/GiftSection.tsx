@@ -5,7 +5,7 @@ import SectionDivider from "./SectionDivider";
 
 const GiftSection = () => {
   return (
-    <section id="gifts" className="py-24 px-4 bg-card/50">
+    <section id="gifts" className="px-4 bg-card/50 py-[2px]">
       <div className="container mx-auto max-w-2xl">
         <SectionDivider />
         <motion.div
@@ -18,7 +18,7 @@ const GiftSection = () => {
           <h2 className="text-4xl md:text-5xl font-display italic text-foreground mb-4">
             Gift List
           </h2>
-          <div className="w-16 h-16 rounded-full bg-secondary flex items-center justify-center mx-auto my-8">
+          <div className="w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4 bg-blush">
             <Gift className="w-7 h-7 text-primary" />
           </div>
           <p className="text-muted-foreground font-body leading-relaxed max-w-lg mx-auto mb-4">

@@ -8,9 +8,9 @@ const schedule = [
   { time: "12:00", event: "Pani puri & bubbles on the lawn" },
   { time: "12:45", event: "Depart for the reception" },
   { time: "13:30", event: "Drinks & canapés on the terrace" },
-  { time: "14:30", event: "Wedding breakfast in the Orion Suite" },
+  { time: "14:30", event: "Wedding breakfast" },
   { time: "16:00", event: "Live band" },
-  { time: "18:00", event: "Cutting of the cake & bouquet toss" },
+  { time: "18:00", event: "Cut the cake & bouquet toss" },
   { time: "18:30", event: "Music & dancing" },
   { time: "22:30", event: "Carriages" },
 ];
@@ -26,7 +26,7 @@ const fadeIn = {
 
 const ScheduleSection = () => {
   return (
-    <section id="our-day" className="py-24 px-4 bg-card/50">
+    <section id="our-day" className="px-4 bg-card/50 py-[2px]">
       <div className="container mx-auto max-w-3xl">
         <SectionDivider />
         <motion.div
@@ -79,7 +79,7 @@ const ScheduleSection = () => {
           transition={{ duration: 0.7 }}
           className="mt-16 bg-secondary/50 rounded-lg p-8 text-center"
         >
-          <div className="w-12 h-12 rounded-full bg-accent flex items-center justify-center mx-auto mb-4">
+          <div className="w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4 bg-blush">
             <Palette className="w-5 h-5 text-primary" />
           </div>
           <h3 className="font-display text-xl italic text-foreground mb-3">
@@ -92,10 +92,10 @@ const ScheduleSection = () => {
             Our colour palette is inspired by nature — soft sage greens with hints of blush pink.
           </p>
           <div className="flex items-center justify-center gap-3">
-            <div className="w-10 h-10 rounded-full bg-sage border border-border" title="Sage" />
+            <div className="w-10 h-10 rounded-full border border-border bg-[#1f567a]" title="Sage" />
             <div className="w-10 h-10 rounded-full bg-sage-deep border border-border" title="Deep sage" />
-            <div className="w-10 h-10 rounded-full bg-eucalyptus border border-border" title="Eucalyptus" />
-            <div className="w-10 h-10 rounded-full bg-blush border border-border" title="Blush pink" />
+            <div className="w-10 h-10 rounded-full border border-border bg-[#8cb686]" title="Eucalyptus" />
+            <div className="w-10 h-10 rounded-full border border-border bg-[#edd4d9]/[0.88]" title="Blush pink" />
             <div className="w-10 h-10 rounded-full bg-cream border border-border" title="Cream" />
           </div>
           <p className="mt-4 text-xs text-muted-foreground font-body">
