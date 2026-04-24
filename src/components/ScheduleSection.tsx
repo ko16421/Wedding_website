@@ -3,14 +3,16 @@ import { Palette } from "lucide-react";
 import SectionDivider from "./SectionDivider";
 
 const schedule = [
-  { time: "1:30 PM", event: "Guests Arrive" },
-  { time: "2:00 PM", event: "Ceremony Begins" },
-  { time: "2:45 PM", event: "Confetti & Photos" },
-  { time: "3:30 PM", event: "Drinks Reception" },
-  { time: "4:30 PM", event: "Wedding Breakfast" },
-  { time: "7:00 PM", event: "First Dance" },
-  { time: "7:30 PM", event: "Evening Celebration" },
-  { time: "11:30 PM", event: "Carriages" },
+  { time: "11:00", event: "Guests arrive at York House" },
+  { time: "11:30", event: "Ceremony begins" },
+  { time: "12:00", event: "Pani puri & bubbles on the lawn" },
+  { time: "12:45", event: "Depart for the reception" },
+  { time: "13:30", event: "Drinks & canapés on the terrace" },
+  { time: "14:30", event: "Wedding breakfast in the Orion Suite" },
+  { time: "16:00", event: "Live band" },
+  { time: "18:00", event: "Cutting of the cake & bouquet toss" },
+  { time: "18:30", event: "Music & dancing" },
+  { time: "22:30", event: "Carriages" },
 ];
 
 const fadeIn = {
