@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { MapPin, Car } from "lucide-react";
+import { MapPin, Car, BedDouble } from "lucide-react";
 import SectionDivider from "./SectionDivider";
 
 const fadeIn = {
@@ -45,7 +45,7 @@ const VenueSection = () => {
               Twickenham<br />
               TW1 3AA
             </p>
-            <p className="mt-4 text-sm text-primary font-body tracking-wide">2:00 PM</p>
+            <p className="mt-4 text-sm text-primary font-body tracking-wide">11:30 AM</p>
           </motion.div>
 
           <motion.div
@@ -59,33 +59,52 @@ const VenueSection = () => {
               <MapPin className="w-5 h-5 text-primary" />
             </div>
             <h3 className="font-display text-2xl italic text-foreground mb-2">Reception</h3>
-            <p className="text-muted-foreground font-body leading-relaxed italic">
-              Reception venue<br />
-              to be confirmed<br />
-              <span className="not-italic">&nbsp;</span><br />
-              <span className="not-italic">&nbsp;</span>
+            <p className="text-muted-foreground font-body leading-relaxed">
+              Harbour Hotel Richmond<br />
+              152–158 Richmond Hill<br />
+              Richmond<br />
+              TW10 6RP
             </p>
-            <p className="mt-4 text-sm text-primary font-body tracking-wide">4:30 PM onwards</p>
+            <p className="mt-4 text-sm text-primary font-body tracking-wide">1:30 PM onwards</p>
           </motion.div>
         </div>
 
-        <motion.div
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true }}
-          variants={fadeIn}
-          className="mt-12 bg-muted/50 rounded-lg p-8 text-center"
-        >
-          <div className="w-12 h-12 rounded-full bg-secondary flex items-center justify-center mx-auto mb-4">
-            <Car className="w-5 h-5 text-primary" />
-          </div>
-          <h3 className="font-display text-xl italic text-foreground mb-3">Parking Information</h3>
-          <p className="text-muted-foreground font-body leading-relaxed max-w-2xl mx-auto">
-            Complimentary parking is available on the estate grounds. Please follow signs to the
-            main car park upon arrival. For those travelling by taxi, the nearest drop-off point
-            is at the main entrance. We kindly encourage carpooling where possible.
-          </p>
-        </motion.div>
+        <div className="mt-12 grid md:grid-cols-2 gap-8">
+          <motion.div
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+            variants={fadeIn}
+            className="bg-muted/50 rounded-lg p-8 text-center"
+          >
+            <div className="w-12 h-12 rounded-full bg-secondary flex items-center justify-center mx-auto mb-4">
+              <Car className="w-5 h-5 text-primary" />
+            </div>
+            <h3 className="font-display text-xl italic text-foreground mb-3">Parking</h3>
+            <p className="text-muted-foreground font-body leading-relaxed">
+              Five parking spaces have been reserved for our guests at Harbour Hotel Richmond.
+              Please let us know in advance if you'd like to claim one. Additional on-street and
+              public parking is available nearby.
+            </p>
+          </motion.div>
+
+          <motion.div
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+            variants={fadeIn}
+            className="bg-muted/50 rounded-lg p-8 text-center"
+          >
+            <div className="w-12 h-12 rounded-full bg-secondary flex items-center justify-center mx-auto mb-4">
+              <BedDouble className="w-5 h-5 text-primary" />
+            </div>
+            <h3 className="font-display text-xl italic text-foreground mb-3">Accommodation</h3>
+            <p className="text-muted-foreground font-body leading-relaxed">
+              Harbour Hotel Richmond is offering discounted rates for our guests. Please get in
+              touch with Kate or Paurakh directly for the booking details.
+            </p>
+          </motion.div>
+        </div>
       </div>
     </section>
   );
