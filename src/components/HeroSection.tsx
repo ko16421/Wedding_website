@@ -12,6 +12,7 @@ const HeroSection = () => {
         height={1080}
       />
       <div className="absolute inset-0 bg-background/40" />
+
       <div className="relative z-10 text-center px-4">
         <motion.p
           initial={{ opacity: 0, y: 20 }}
