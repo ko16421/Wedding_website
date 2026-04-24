@@ -11,7 +11,7 @@ const HeroSection = () => {
         width={1920}
         height={1080}
       />
-      <div className="absolute inset-0 bg-background/40" />
+      <div className="absolute inset-0 bg-background" />
 
       <div className="relative z-10 text-center px-4">
         <motion.p
@@ -20,7 +20,7 @@ const HeroSection = () => {
           transition={{ duration: 0.8, delay: 0.2 }}
           className="text-sm tracking-[0.35em] uppercase font-body text-muted-foreground mb-6"
         >
-          Together with their families
+          Celebrating the marriage of
         </motion.p>
         <motion.h1
           initial={{ opacity: 0, y: 30 }}

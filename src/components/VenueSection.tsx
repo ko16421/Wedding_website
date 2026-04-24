@@ -23,7 +23,7 @@ const VenueSection = () => {
             The Venue
           </h2>
           <p className="text-muted-foreground font-body tracking-wide">
-            We can't wait to celebrate with you at this beautiful location
+            ​
           </p>
         </motion.div>
 
