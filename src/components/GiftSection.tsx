@@ -25,11 +25,6 @@ const GiftSection = () => {
             Your presence at our wedding is the greatest gift of all. However, if you wish to
             honour us with a gift, we have put together a small gift list for your convenience.
           </p>
-          <p className="text-muted-foreground font-body leading-relaxed max-w-lg mx-auto mb-8">
-            We would also be incredibly grateful for contributions towards our honeymoon fund
-            as we plan our first adventure as a married couple.
-          </p>
-
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button
               variant="outline"
