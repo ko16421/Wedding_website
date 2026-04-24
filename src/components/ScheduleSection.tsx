@@ -77,7 +77,7 @@ const ScheduleSection = () => {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.7 }}
-          className="mt-16 bg-secondary/50 rounded-lg p-8 text-center"
+          className="mt-16 rounded-lg p-8 text-center bg-card"
         >
           <div className="w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4 bg-blush">
             <Palette className="w-5 h-5 text-primary" />
@@ -86,17 +86,17 @@ const ScheduleSection = () => {
             Dress Code & Colour Theme
           </h3>
           <p className="text-muted-foreground font-body leading-relaxed max-w-xl mx-auto mb-4">
-            We'd love for our guests to dress in semi-formal / cocktail attire.
+            Our dress code is garden party formal.
           </p>
           <p className="text-muted-foreground font-body leading-relaxed max-w-xl mx-auto mb-6">
-            Our colour palette is inspired by nature — soft sage greens with hints of blush pink.
+            Our colour palette includes blues, greens and hints of pink.
           </p>
           <div className="flex items-center justify-center gap-3">
-            <div className="w-10 h-10 rounded-full border border-border bg-[#1f567a]" title="Sage" />
-            <div className="w-10 h-10 rounded-full bg-sage-deep border border-border" title="Deep sage" />
-            <div className="w-10 h-10 rounded-full border border-border bg-[#8cb686]" title="Eucalyptus" />
-            <div className="w-10 h-10 rounded-full border border-border bg-[#edd4d9]/[0.88]" title="Blush pink" />
-            <div className="w-10 h-10 rounded-full bg-cream border border-border" title="Cream" />
+            <div className="w-10 h-10 rounded-full bg-[#1f567a] border-solid border border-neutral-950/[0.42]" title="Sage" />
+            <div className="w-10 h-10 rounded-full bg-sage-deep border border-black/[0.46]" title="Deep sage" />
+            <div className="w-10 h-10 rounded-full border bg-[#8cb686] border-black/[0.43]" title="Eucalyptus" />
+            <div className="w-10 h-10 rounded-full border bg-[#edd4d9]/[0.88] border-black/[0.42]" title="Blush pink" />
+            <div className="w-10 h-10 rounded-full bg-cream border border-black/[0.43]" title="Cream" />
           </div>
           <p className="mt-4 text-xs text-muted-foreground font-body">
             We kindly ask guests to avoid wearing white or black
