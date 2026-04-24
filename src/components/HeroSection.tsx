@@ -27,7 +27,7 @@ const HeroSection = () => {
           transition={{ duration: 1, delay: 0.5 }}
           className="text-6xl md:text-8xl lg:text-9xl font-display italic text-foreground leading-tight"
         >
-          Emma & James
+          Kate & Paurakh
         </motion.h1>
         <motion.div
           initial={{ opacity: 0 }}
@@ -37,10 +37,10 @@ const HeroSection = () => {
         >
           <div className="w-px h-12 bg-primary/40" />
           <p className="text-lg tracking-[0.2em] uppercase font-body text-muted-foreground">
-            Saturday, 12th July 2025
+            Sunday, 21st June 2026
           </p>
           <p className="font-display italic text-xl text-foreground/70">
-            The Gardens at Highfield Manor
+            York House, Twickenham
           </p>
         </motion.div>
       </div>
