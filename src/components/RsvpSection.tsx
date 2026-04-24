@@ -15,6 +15,7 @@ const RsvpSection = () => {
     guests: "1",
     meal: "",
     dietary: "",
+    parking: "",
     message: "",
   });
 
@@ -23,7 +24,7 @@ const RsvpSection = () => {
     toast.success("Thank you for your RSVP!", {
       description: "We've received your response and can't wait to celebrate with you.",
     });
-    setFormData({ name: "", email: "", attending: "", guests: "1", meal: "", dietary: "", message: "" });
+    setFormData({ name: "", email: "", attending: "", guests: "1", meal: "", dietary: "", parking: "", message: "" });
   };
 
   const update = (field: string, value: string) =>
@@ -143,6 +144,26 @@ const RsvpSection = () => {
                   placeholder="Please let us know of any dietary needs"
                   className="bg-background border-border"
                 />
+              </div>
+
+              <div className="space-y-2">
+                <Label className="font-body text-sm tracking-wide">Will you require parking? *</Label>
+                <div className="flex gap-4">
+                  {["Yes, please", "No, thank you"].map((opt) => (
+                    <button
+                      key={opt}
+                      type="button"
+                      onClick={() => update("parking", opt)}
+                      className={`flex-1 py-3 px-4 rounded-md border text-sm font-body transition-all duration-300 ${
+                        formData.parking === opt
+                          ? "border-primary bg-primary/10 text-primary"
+                          : "border-border bg-background text-muted-foreground hover:border-primary/50"
+                      }`}
+                    >
+                      {opt}
+                    </button>
+                  ))}
+                </div>
               </div>
             </>
           )}
