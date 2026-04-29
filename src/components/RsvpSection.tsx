@@ -7,13 +7,32 @@ import { Textarea } from "@/components/ui/textarea";
 import { toast } from "sonner";
 import SectionDivider from "./SectionDivider";
 
+const STARTERS = [
+  "Chicken liver pâté with onion jam, soft herb salad, ciabatta bread",
+  "Smoked salmon cannelloni, avocado salsa, caviar, lemon dressing",
+  "Roasted red pepper and tomato & basil soup",
+];
+
+const MAINS = [
+  "Roast chicken breast with white truffle mash, wild mushroom sauce and broccoli",
+  "Beef sirloin, fondant potato, caramelised onion, seasonal veg and red wine jus",
+  "Truffle wellington — aubergine set on portobello mushroom with mushroom duxelles, herb crust and puff pastry",
+];
+
+const DESSERTS = [
+  "Brownie with white chocolate ice cream, raspberry, mint",
+  "Warm apple and blackberry crumble and custard",
+  "White chocolate and strawberry Eton mess",
+];
+
 const RsvpSection = () => {
   const [formData, setFormData] = useState({
     name: "",
     email: "",
     attending: "",
-    guests: "1",
-    meal: "",
+    starter: "",
+    main: "",
+    dessert: "",
     dietary: "",
     parking: "",
     message: "",
@@ -24,11 +43,33 @@ const RsvpSection = () => {
     toast.success("Thank you for your RSVP!", {
       description: "We've received your response and can't wait to celebrate with you.",
     });
-    setFormData({ name: "", email: "", attending: "", guests: "1", meal: "", dietary: "", parking: "", message: "" });
+    setFormData({ name: "", email: "", attending: "", starter: "", main: "", dessert: "", dietary: "", parking: "", message: "" });
   };
 
   const update = (field: string, value: string) =>
     setFormData((prev) => ({ ...prev, [field]: value }));
+
+  const renderCourse = (label: string, field: "starter" | "main" | "dessert", options: string[]) => (
+    <div className="space-y-2">
+      <Label className="font-body text-sm tracking-wide">{label} *</Label>
+      <div className="flex flex-col gap-2">
+        {options.map((opt) => (
+          <button
+            key={opt}
+            type="button"
+            onClick={() => update(field, opt)}
+            className={`py-3 px-4 rounded-md border text-sm font-body text-left transition-all duration-300 ${
+              formData[field] === opt
+                ? "border-primary bg-primary/10 text-primary"
+                : "border-border bg-background text-muted-foreground hover:border-primary/50"
+            }`}
+          >
+            {opt}
+          </button>
+        ))}
+      </div>
+    </div>
+  );
 
   return (
     <section id="rsvp" className="px-4 py-[2px]">
@@ -104,37 +145,16 @@ const RsvpSection = () => {
               <p className="font-body text-sm text-muted-foreground italic">
                 If we have invited one of your loved ones, please ask them to complete this form separately so they can register their meal preferences.
               </p>
-              <div className="grid md:grid-cols-2 gap-6">
-                <div className="space-y-2">
-                  <Label className="font-body text-sm tracking-wide">Number of Guests</Label>
-                  <Input
-                    type="number"
-                    min="1"
-                    max="5"
-                    value={formData.guests}
-                    onChange={(e) => update("guests", e.target.value)}
-                    className="bg-background border-border"
-                  />
+              <div className="space-y-6">
+                <div className="space-y-1">
+                  <Label className="font-body text-sm tracking-wide text-foreground">Meal Preferences</Label>
+                  <p className="font-body text-sm text-muted-foreground">
+                    Please select one starter, one main and one dessert.
+                  </p>
                 </div>
-                <div className="space-y-2">
-                  <Label className="font-body text-sm tracking-wide">Meal Preference *</Label>
-                  <div className="flex flex-col gap-2">
-                    {["Meat", "Fish", "Vegetarian", "Vegan"].map((meal) => (
-                      <button
-                        key={meal}
-                        type="button"
-                        onClick={() => update("meal", meal)}
-                        className={`py-2 px-4 rounded-md border text-sm font-body text-left transition-all duration-300 ${
-                          formData.meal === meal
-                            ? "border-primary bg-primary/10 text-primary"
-                            : "border-border bg-background text-muted-foreground hover:border-primary/50"
-                        }`}
-                      >
-                        {meal}
-                      </button>
-                    ))}
-                  </div>
-                </div>
+                {renderCourse("Starter", "starter", STARTERS)}
+                {renderCourse("Main", "main", MAINS)}
+                {renderCourse("Dessert", "dessert", DESSERTS)}
               </div>
 
               <div className="space-y-2">
