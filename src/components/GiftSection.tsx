@@ -2,11 +2,28 @@ import { motion } from "framer-motion";
 import { Gift, ExternalLink } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import SectionDivider from "./SectionDivider";
+import wildflowerSprig from "@/assets/wildflower-sprig.png";
 
 const GiftSection = () => {
   return (
-    <section id="gifts" className="px-4 py-[2px] bg-background">
-      <div className="container mx-auto max-w-2xl">
+    <section id="gifts" className="relative px-4 py-[2px] bg-background overflow-hidden">
+      <img
+        src={wildflowerSprig}
+        alt=""
+        className="hidden md:block absolute top-12 left-4 w-20 lg:w-28 opacity-60 pointer-events-none select-none -rotate-12"
+        loading="lazy"
+        width={512}
+        height={1024}
+      />
+      <img
+        src={wildflowerSprig}
+        alt=""
+        className="hidden md:block absolute bottom-12 right-4 w-20 lg:w-28 opacity-60 pointer-events-none select-none rotate-12 -scale-x-100"
+        loading="lazy"
+        width={512}
+        height={1024}
+      />
+      <div className="container mx-auto max-w-2xl relative z-10">
         <SectionDivider />
         <motion.div
           initial={{ opacity: 0, y: 30 }}
