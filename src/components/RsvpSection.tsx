@@ -101,6 +101,9 @@ const RsvpSection = () => {
 
           {formData.attending === "Joyfully accepts" && (
             <>
+              <p className="font-body text-sm text-muted-foreground italic">
+                If we have invited one of your loved ones, please ask them to complete this form separately so they can register their meal preferences.
+              </p>
               <div className="grid md:grid-cols-2 gap-6">
                 <div className="space-y-2">
                   <Label className="font-body text-sm tracking-wide">Number of Guests</Label>
