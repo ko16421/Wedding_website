@@ -75,12 +75,12 @@ const VenueSection = () => {
             whileInView="visible"
             viewport={{ once: true }}
             variants={fadeIn}
-            className="bg-muted/50 rounded-lg p-8 text-center"
+            className="bg-card rounded-lg p-8 border border-border text-center"
           >
             <div className="w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4 bg-blush">
               <Car className="w-5 h-5 text-primary" />
             </div>
-            <h3 className="font-display text-xl italic text-foreground mb-3">Parking</h3>
+            <h3 className="font-display text-2xl italic text-foreground mb-2">Parking</h3>
             <p className="text-muted-foreground font-body leading-relaxed">
               Five parking spaces have been reserved for our guests at Harbour Hotel Richmond.
               Please let us know in advance if you'd like to claim one. Additional on-street and
@@ -93,12 +93,12 @@ const VenueSection = () => {
             whileInView="visible"
             viewport={{ once: true }}
             variants={fadeIn}
-            className="bg-muted/50 rounded-lg p-8 text-center"
+            className="bg-card rounded-lg p-8 border border-border text-center"
           >
             <div className="w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4 bg-blush">
               <BedDouble className="w-5 h-5 text-primary" />
             </div>
-            <h3 className="font-display text-xl italic text-foreground mb-3">Accommodation</h3>
+            <h3 className="font-display text-2xl italic text-foreground mb-2">Accommodation</h3>
             <p className="text-muted-foreground font-body leading-relaxed">
               Harbour Hotel Richmond is offering discounted rates for our guests. Please get in
               touch with Kate or Paurakh directly for the booking details.
