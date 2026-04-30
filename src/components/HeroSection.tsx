@@ -22,7 +22,7 @@ const HeroSection = () => {
           transition={{ duration: 1.2, delay: 0.3 }}
           className="text-6xl md:text-8xl lg:text-[9rem] font-display italic text-white leading-[0.95] drop-shadow-[0_4px_24px_rgba(0,0,0,0.5)] flex flex-col"
         >
-          <span className="block self-start">Kate</span>
+          <span className="block self-start rounded-none">Kate</span>
           <span className="block text-5xl md:text-7xl my-2 md:my-4 text-white/80 self-center">
             &amp;
           </span>
