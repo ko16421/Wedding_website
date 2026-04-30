@@ -33,7 +33,7 @@ const HeroSection = () => {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 1, delay: 1.2 }}
-          className="mt-10 items-center justify-end gap-[15px] flex flex-col"
+          className="mt-32 md:mt-48 items-center justify-end gap-[15px] flex flex-col"
         >
           <div className="w-px h-12 bg-white/50" />
           <p className="text-sm md:text-base tracking-[0.3em] uppercase font-body text-white/90">
