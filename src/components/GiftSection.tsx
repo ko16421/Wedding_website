@@ -39,8 +39,7 @@ const GiftSection = () => {
             <Gift className="w-7 h-7 text-primary" />
           </div>
           <p className="text-muted-foreground font-body leading-relaxed max-w-lg mx-auto mb-4">
-            Your presence at our wedding is the greatest gift of all. However, if you wish to
-            honour us with a gift, we have put together a small gift list for your convenience.
+            Your presence at our wedding is the greatest gift of all. However, for those who would like to, we have put together a small gift list for inspiration.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button
