@@ -1,6 +1,5 @@
 import { motion } from "framer-motion";
 import heroBg from "@/assets/hero-couple.jpeg";
-import wildflowerSprig from "@/assets/wildflower-sprig.png";
 
 const HeroSection = () => {
   return (
@@ -16,46 +15,15 @@ const HeroSection = () => {
       <div className="absolute inset-0 bg-gradient-to-b from-black/50 via-black/30 to-black/70" />
       <div className="absolute inset-0 bg-gradient-to-t from-background/40 to-transparent" />
 
-      {/* Soft botanical accents at corners only */}
-      <motion.img
-        src={wildflowerSprig}
-        alt=""
-        initial={{ opacity: 0, y: -10 }}
-        animate={{ opacity: 0.5, y: 0 }}
-        transition={{ duration: 1.4, delay: 0.6 }}
-        className="absolute top-6 left-6 w-20 md:w-28 pointer-events-none select-none -rotate-12 mix-blend-screen"
-        width={512}
-        height={1024}
-      />
-      <motion.img
-        src={wildflowerSprig}
-        alt=""
-        initial={{ opacity: 0, y: 10 }}
-        animate={{ opacity: 0.5, y: 0 }}
-        transition={{ duration: 1.4, delay: 0.7 }}
-        className="absolute bottom-6 right-6 w-20 md:w-28 pointer-events-none select-none rotate-12 -scale-x-100 mix-blend-screen"
-        width={512}
-        height={1024}
-      />
-
       <div className="relative z-10 text-center px-4 max-w-4xl">
-        <motion.p
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.2 }}
-          className="text-xs md:text-sm tracking-[0.4em] uppercase font-body text-white/80 mb-8"
-        >
-          Together with their families
-        </motion.p>
-
         <motion.h1
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 1.2, delay: 0.5 }}
+          transition={{ duration: 1.2, delay: 0.3 }}
           className="text-6xl md:text-8xl lg:text-[9rem] font-display italic text-white leading-[0.95] drop-shadow-[0_4px_24px_rgba(0,0,0,0.5)]"
         >
           Kate
-          <span className="block text-3xl md:text-5xl my-2 md:my-4 not-italic font-body tracking-[0.3em] text-white/70">
+          <span className="block text-5xl md:text-7xl my-2 md:my-4 text-white/80">
             &amp;
           </span>
           Paurakh
