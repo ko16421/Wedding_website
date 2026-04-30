@@ -142,14 +142,14 @@ const RsvpSection = () => {
 
           {formData.attending === "Joyfully accepts" && (
             <>
-              <p className="font-body text-sm text-muted-foreground italic">
+              <p className="font-body text-sm text-muted-foreground italic font-semibold">
                 If we have invited one of your loved ones, please ask them to complete this form separately so they can register their meal preferences.
               </p>
               <div className="space-y-6">
                 <div className="space-y-1">
                   <Label className="font-body text-sm tracking-wide text-foreground">Meal Preferences</Label>
                   <p className="font-body text-sm text-muted-foreground">
-                    Please select one starter, one main and one dessert.
+                    Please select your preferred starter, main and dessert.
                   </p>
                 </div>
                 {renderCourse("Starter", "starter", STARTERS)}
