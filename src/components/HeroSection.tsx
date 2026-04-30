@@ -20,20 +20,20 @@ const HeroSection = () => {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1.2, delay: 0.3 }}
-          className="text-6xl md:text-8xl lg:text-[9rem] font-display italic text-white leading-[0.95] drop-shadow-[0_4px_24px_rgba(0,0,0,0.5)] flex items-center justify-center flex-wrap gap-4 md:gap-8"
+          className="text-6xl md:text-8xl lg:text-[9rem] font-display italic text-white leading-[0.95] drop-shadow-[0_4px_24px_rgba(0,0,0,0.5)] flex items-center justify-center flex-wrap gap-4 md:gap-8 text-justify mx-0 px-0"
         >
-          <span className="text-6xl">Kate</span>
-          <span className="text-5xl md:text-7xl text-white/80">
+          <span className="text-7xl text-left mx-0 px-[30px]">Kate</span>
+          <span className="text-5xl md:text-7xl text-white/80 mx-[40px]">
             &amp;
           </span>
-          <span className="text-6xl">Paurakh</span>
+          <span className="text-7xl text-right mx-0">Paurakh</span>
         </motion.h1>
 
         <motion.div
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 1, delay: 1.2 }}
-          className="mt-10 flex flex-col items-center gap-3"
+          className="mt-10 items-center justify-end gap-[15px] flex flex-col"
         >
           <div className="w-px h-12 bg-white/50" />
           <p className="text-sm md:text-base tracking-[0.3em] uppercase font-body text-white/90">
