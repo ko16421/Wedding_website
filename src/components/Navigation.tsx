@@ -27,7 +27,7 @@ const Navigation = () => {
           <a
             key={item.href}
             href={item.href}
-            className="text-sm tracking-[0.2em] uppercase font-body transition-colors duration-300 text-[#8d8153]"
+            className="text-sm tracking-[0.2em] uppercase font-body transition-colors duration-300 text-[#cfcdba]"
           >
             {item.label}
           </a>
