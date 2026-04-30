@@ -22,7 +22,7 @@ const Navigation = () => {
         scrolled ? "bg-background/90 backdrop-blur-md shadow-sm py-3" : "bg-transparent py-6"
       }`}
     >
-      <div className="container mx-auto flex items-center justify-center gap-8 md:gap-12 text-card">
+      <div className="container mx-auto flex items-center justify-center gap-8 md:gap-12 text-secondary">
         {navItems.map((item) => (
           <a
             key={item.href}
