@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 
 const navItems = [
   { label: "Our Day", href: "#our-day" },
-  { label: "Venue", href: "#venue" },
+  { label: "Venues", href: "#venue" },
   { label: "RSVP", href: "#rsvp" },
   { label: "Gifts", href: "#gifts" },
 ];
@@ -22,12 +22,12 @@ const Navigation = () => {
         scrolled ? "bg-background/90 backdrop-blur-md shadow-sm py-3" : "bg-transparent py-6"
       }`}
     >
-      <div className="container mx-auto flex items-center justify-center gap-8 md:gap-12 text-secondary">
+      <div className="container flex items-center justify-center gap-8 md:gap-12 text-secondary mx-0">
         {navItems.map((item) => (
           <a
             key={item.href}
             href={item.href}
-            className="text-sm tracking-[0.2em] uppercase font-body transition-colors duration-300 text-[#cfcdba]"
+            className="text-sm tracking-[0.2em] uppercase font-body transition-colors duration-300 text-[#cfcdba] px-[30px]"
           >
             {item.label}
           </a>
