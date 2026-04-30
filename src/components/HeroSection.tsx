@@ -40,7 +40,7 @@ const HeroSection = () => {
             21 · 06 · 2026
           </p>
           <p className="font-display italic text-lg md:text-xl text-white/80">
-            York House · Twickenham
+            York House
           </p>
         </motion.div>
       </div>
