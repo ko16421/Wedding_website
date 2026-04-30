@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import heroBg from "@/assets/hero-botanical.jpg";
+import heroBg from "@/assets/hero-couple.jpeg";
 import wildflowerSprig from "@/assets/wildflower-sprig.png";
 import wildflowerCluster from "@/assets/wildflower-cluster.png";
 
@@ -8,12 +8,12 @@ const HeroSection = () => {
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
       <img
         src={heroBg}
-        alt="Botanical watercolor illustration"
+        alt="Kate and Paurakh embracing among autumn leaves"
         className="absolute inset-0 w-full h-full object-cover"
         width={1920}
         height={1080}
       />
-      <div className="absolute inset-0 bg-background" />
+      <div className="absolute inset-0 bg-background/50" />
 
       <motion.img
         src={wildflowerCluster}
