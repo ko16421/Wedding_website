@@ -60,8 +60,8 @@ const RsvpSection = () => {
             onClick={() => update(field, opt)}
             className={`py-3 px-4 rounded-md border text-sm font-body text-left transition-all duration-300 ${
               formData[field] === opt
-                ? "border-primary bg-primary/10 text-primary"
-                : "border-border bg-background text-muted-foreground hover:border-primary/50"
+                ? "border-background bg-background/10 text-background"
+                : "border-background/30 bg-transparent text-card-foreground/70 hover:border-background/60"
             }`}
           >
             {opt}
@@ -82,8 +82,8 @@ const RsvpSection = () => {
           transition={{ duration: 0.7 }}
           className="text-center mb-12"
         >
-          <h2 className="text-4xl md:text-5xl font-display italic text-foreground mb-4">RSVP</h2>
-          <p className="text-muted-foreground font-body tracking-wide">
+          <h2 className="text-4xl md:text-5xl font-display italic text-card mb-4 drop-shadow-[0_2px_12px_rgba(0,0,0,0.4)]">RSVP</h2>
+          <p className="text-foreground/70 font-body tracking-[0.2em] uppercase text-sm">
             Kindly respond by 1st May 2026
           </p>
         </motion.div>
@@ -94,7 +94,7 @@ const RsvpSection = () => {
           viewport={{ once: true }}
           transition={{ duration: 0.7, delay: 0.2 }}
           onSubmit={handleSubmit}
-          className="bg-card rounded-lg p-8 md:p-10 border border-border space-y-6"
+          className="bg-card text-card-foreground rounded-lg p-8 md:p-10 border border-border space-y-6"
         >
           <div className="grid md:grid-cols-2 gap-6">
             <div className="space-y-2">
