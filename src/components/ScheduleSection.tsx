@@ -26,7 +26,7 @@ const fadeIn = {
 
 const ScheduleSection = () => {
   return (
-    <section id="our-day" className="px-4 bg-card/50 py-[2px]">
+    <section id="our-day" className="px-4 bg-background py-[2px]">
       <div className="container mx-auto max-w-3xl">
         <SectionDivider />
         <motion.div
@@ -36,10 +36,10 @@ const ScheduleSection = () => {
           transition={{ duration: 0.7 }}
           className="text-center mb-16"
         >
-          <h2 className="text-4xl md:text-5xl font-display italic text-foreground mb-4">
+          <h2 className="text-4xl md:text-5xl font-display italic text-card mb-4 drop-shadow-[0_2px_12px_rgba(0,0,0,0.4)]">
             Our Day
           </h2>
-          <p className="text-muted-foreground font-body tracking-wide">
+          <p className="text-foreground/70 font-body tracking-[0.2em] uppercase text-sm">
             Here's what to expect
           </p>
         </motion.div>
@@ -59,7 +59,7 @@ const ScheduleSection = () => {
               }`}
             >
               <div className={`w-1/2 ${i % 2 === 0 ? "text-right pr-8" : "text-left pl-8"}`}>
-                <p className="text-sm tracking-[0.15em] uppercase text-primary font-body">
+                <p className="text-sm tracking-[0.2em] uppercase text-[#cfcdba] font-body">
                   {item.time}
                 </p>
                 <p className="font-display text-lg italic text-foreground">{item.event}</p>
@@ -77,18 +77,18 @@ const ScheduleSection = () => {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.7 }}
-          className="mt-16 rounded-lg p-8 text-center bg-card"
+          className="mt-16 rounded-lg p-8 text-center bg-muted border border-border"
         >
-          <div className="w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4 bg-blush">
-            <Palette className="w-5 h-5 text-primary" />
+          <div className="w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4 bg-card">
+            <Palette className="w-5 h-5 text-background" />
           </div>
           <h3 className="font-display text-xl italic text-foreground mb-3">
             Dress Code & Colour Theme
           </h3>
-          <p className="text-muted-foreground font-body leading-relaxed max-w-xl mx-auto mb-4">
+          <p className="text-foreground/80 font-body leading-relaxed max-w-xl mx-auto mb-4">
             Our dress code is garden party formal.
           </p>
-          <p className="text-muted-foreground font-body leading-relaxed max-w-xl mx-auto mb-6">
+          <p className="text-foreground/80 font-body leading-relaxed max-w-xl mx-auto mb-6">
             Our colour palette includes blues, greens and hints of pink.
           </p>
           <div className="flex items-center justify-center gap-3">
@@ -98,7 +98,7 @@ const ScheduleSection = () => {
             <div className="w-10 h-10 rounded-full border bg-[#edd4d9]/[0.88] border-black/[0.42]" title="Blush pink" />
             <div className="w-10 h-10 rounded-full bg-cream border border-black/[0.43]" title="Cream" />
           </div>
-          <p className="mt-4 text-xs text-muted-foreground font-body">
+          <p className="mt-4 text-xs text-foreground/60 font-body">
             We kindly ask guests to avoid wearing white or black
           </p>
         </motion.div>
