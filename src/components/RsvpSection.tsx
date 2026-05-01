@@ -130,8 +130,8 @@ const RsvpSection = () => {
                   onClick={() => update("attending", opt)}
                   className={`flex-1 py-3 px-4 rounded-md border text-sm font-body transition-all duration-300 ${
                     formData.attending === opt
-                      ? "border-primary bg-primary/10 text-primary"
-                      : "border-border bg-background text-muted-foreground hover:border-primary/50"
+                      ? "border-background bg-background/10 text-background"
+                      : "border-background/30 bg-transparent text-card-foreground/70 hover:border-background/60"
                   }`}
                 >
                   {opt}
@@ -179,8 +179,8 @@ const RsvpSection = () => {
                       onClick={() => update("parking", opt)}
                       className={`flex-1 py-3 px-4 rounded-md border text-sm font-body transition-all duration-300 ${
                         formData.parking === opt
-                          ? "border-primary bg-primary/10 text-primary"
-                          : "border-border bg-background text-muted-foreground hover:border-primary/50"
+                          ? "border-background bg-background/10 text-background"
+                          : "border-background/30 bg-transparent text-card-foreground/70 hover:border-background/60"
                       }`}
                     >
                       {opt}
@@ -204,7 +204,7 @@ const RsvpSection = () => {
 
           <Button
             type="submit"
-            className="w-full bg-primary text-primary-foreground hover:bg-primary/90 font-body tracking-[0.15em] uppercase text-sm py-6"
+            className="w-full bg-background text-foreground hover:bg-background/90 font-body tracking-[0.2em] uppercase text-sm py-6"
           >
             Send RSVP
           </Button>
