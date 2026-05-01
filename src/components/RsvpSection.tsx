@@ -104,7 +104,7 @@ const RsvpSection = () => {
                 value={formData.name}
                 onChange={(e) => update("name", e.target.value)}
                 placeholder="Your full name"
-                className="bg-background border-border"
+                className="bg-card-foreground/5 border-card-foreground/20 text-card-foreground placeholder:text-card-foreground/40"
               />
             </div>
             <div className="space-y-2">
@@ -115,7 +115,7 @@ const RsvpSection = () => {
                 value={formData.email}
                 onChange={(e) => update("email", e.target.value)}
                 placeholder="your@email.com"
-                className="bg-background border-border"
+                className="bg-card-foreground/5 border-card-foreground/20 text-card-foreground placeholder:text-card-foreground/40"
               />
             </div>
           </div>
@@ -165,7 +165,7 @@ const RsvpSection = () => {
                   value={formData.dietary}
                   onChange={(e) => update("dietary", e.target.value)}
                   placeholder="Please let us know of any dietary needs"
-                  className="bg-background border-border"
+                  className="bg-card-foreground/5 border-card-foreground/20 text-card-foreground placeholder:text-card-foreground/40"
                 />
               </div>
 
@@ -198,7 +198,7 @@ const RsvpSection = () => {
               onChange={(e) => update("message", e.target.value)}
               placeholder="Share your well-wishes..."
               rows={3}
-              className="bg-background border-border resize-none"
+              className="bg-card-foreground/5 border-card-foreground/20 text-card-foreground placeholder:text-card-foreground/40 resize-none"
             />
           </div>
 
