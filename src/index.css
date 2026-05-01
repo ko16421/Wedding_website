@@ -6,33 +6,34 @@
 
 @layer base {
   :root {
-    --background: 60 20% 97%;
-    --foreground: 150 10% 20%;
+    /* Cinematic dark palette with cream + gold-olive accents (matches hero) */
+    --background: 150 12% 8%;
+    --foreground: 54 18% 86%;
 
-    --card: 60 15% 95%;
-    --card-foreground: 150 10% 20%;
+    --card: 54 18% 86%;
+    --card-foreground: 150 12% 8%;
 
-    --popover: 60 20% 97%;
-    --popover-foreground: 150 10% 20%;
+    --popover: 150 12% 10%;
+    --popover-foreground: 54 18% 86%;
 
-    --primary: 150 25% 42%;
-    --primary-foreground: 60 20% 97%;
+    --primary: 54 14% 56%;
+    --primary-foreground: 150 12% 8%;
 
-    --secondary: 348 35% 90%;
-    --secondary-foreground: 150 10% 20%;
+    --secondary: 54 18% 80%;
+    --secondary-foreground: 150 12% 8%;
 
-    --muted: 150 15% 90%;
-    --muted-foreground: 150 8% 45%;
+    --muted: 150 8% 18%;
+    --muted-foreground: 54 10% 70%;
 
-    --accent: 348 30% 85%;
-    --accent-foreground: 150 10% 20%;
+    --accent: 54 14% 56%;
+    --accent-foreground: 150 12% 8%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 40% 98%;
 
-    --border: 150 15% 85%;
-    --input: 150 15% 85%;
-    --ring: 150 25% 42%;
+    --border: 54 10% 30%;
+    --input: 54 10% 30%;
+    --ring: 54 14% 56%;
 
     --radius: 0.5rem;
 
