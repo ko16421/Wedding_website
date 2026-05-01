@@ -21,11 +21,11 @@ const Footer = () => (
     />
     <div className="relative z-10">
     <SectionDivider />
-    <p className="font-display italic text-3xl text-foreground mb-2">Kate & Paurakh</p>
-    <p className="text-sm text-muted-foreground font-body tracking-[0.2em] uppercase">
+    <p className="font-display italic text-3xl text-card mb-2 drop-shadow-[0_2px_12px_rgba(0,0,0,0.4)]">Kate & Paurakh</p>
+    <p className="text-sm text-foreground/70 font-body tracking-[0.3em] uppercase">
       21 · 06 · 2026
     </p>
-    <p className="mt-8 text-xs text-muted-foreground/60 font-body">
+    <p className="mt-8 text-xs text-foreground/50 font-body tracking-[0.2em] uppercase">
       Made with love
     </p>
     </div>
