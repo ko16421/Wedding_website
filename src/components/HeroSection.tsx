@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import heroBg from "@/assets/hero-couple.jpeg";
+import heroBg from "@/assets/site-bg.jpg";
 
 const HeroSection = () => {
   return (
