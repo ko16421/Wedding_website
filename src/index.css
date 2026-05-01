@@ -6,34 +6,34 @@
 
 @layer base {
   :root {
-    /* Cinematic dark palette with cream + gold-olive accents (matches hero) */
-    --background: 150 12% 8%;
-    --foreground: 54 18% 86%;
+    /* Monochrome cinematic palette to match B&W autumn portrait */
+    --background: 30 8% 10%;
+    --foreground: 36 14% 86%;
 
-    --card: 54 18% 86%;
-    --card-foreground: 150 12% 8%;
+    --card: 36 14% 88%;
+    --card-foreground: 30 8% 10%;
 
-    --popover: 150 12% 10%;
-    --popover-foreground: 54 18% 86%;
+    --popover: 30 8% 12%;
+    --popover-foreground: 36 14% 86%;
 
-    --primary: 54 14% 56%;
-    --primary-foreground: 150 12% 8%;
+    --primary: 36 10% 60%;
+    --primary-foreground: 30 8% 10%;
 
-    --secondary: 54 18% 80%;
-    --secondary-foreground: 150 12% 8%;
+    --secondary: 36 12% 80%;
+    --secondary-foreground: 30 8% 10%;
 
-    --muted: 150 8% 18%;
-    --muted-foreground: 54 10% 70%;
+    --muted: 30 6% 18%;
+    --muted-foreground: 36 8% 72%;
 
-    --accent: 54 14% 56%;
-    --accent-foreground: 150 12% 8%;
+    --accent: 36 10% 60%;
+    --accent-foreground: 30 8% 10%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 40% 98%;
 
-    --border: 54 10% 30%;
-    --input: 54 10% 30%;
-    --ring: 54 14% 56%;
+    --border: 36 8% 32%;
+    --input: 36 8% 32%;
+    --ring: 36 10% 60%;
 
     --radius: 0.5rem;
 
