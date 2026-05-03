@@ -24,19 +24,13 @@ const GiftSection = () => {
           <p className="text-foreground/80 font-body leading-relaxed max-w-lg mx-auto mb-4">
             Your presence at our wedding is the greatest gift of all. However, for those who would like to, we have put together a small gift list for inspiration.
           </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+          <div className="flex justify-center">
             <Button
               variant="outline"
               className="font-body tracking-[0.2em] uppercase text-sm border-primary text-primary bg-transparent hover:bg-primary hover:text-primary-foreground gap-2"
               onClick={() => window.open("#", "_blank")}
             >
               View Gift List <ExternalLink className="w-4 h-4" />
-            </Button>
-            <Button
-              className="bg-primary text-primary-foreground hover:bg-primary/90 font-body tracking-[0.2em] uppercase text-sm gap-2"
-              onClick={() => window.open("#", "_blank")}
-            >
-              Honeymoon Fund <ExternalLink className="w-4 h-4" />
             </Button>
           </div>
         </motion.div>
