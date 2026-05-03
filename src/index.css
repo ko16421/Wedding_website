@@ -31,9 +31,9 @@
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 40% 98%;
 
-    --border: 36 8% 32%;
-    --input: 36 8% 32%;
-    --ring: 36 10% 60%;
+    --border: 30 10% 80%;
+    --input: 30 10% 80%;
+    --ring: 30 14% 35%;
 
     --radius: 0.5rem;
 
