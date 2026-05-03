@@ -6,34 +6,34 @@
 
 @layer base {
   :root {
-    /* Monochrome cinematic palette to match B&W autumn portrait */
-    --background: 30 8% 10%;
-    --foreground: 36 14% 86%;
+    /* Light, warm, editorial palette */
+    --background: 36 30% 96%;
+    --foreground: 30 12% 18%;
 
-    --card: 36 14% 88%;
-    --card-foreground: 30 8% 10%;
+    --card: 36 24% 92%;
+    --card-foreground: 30 12% 18%;
 
-    --popover: 30 8% 12%;
-    --popover-foreground: 36 14% 86%;
+    --popover: 36 30% 96%;
+    --popover-foreground: 30 12% 18%;
 
-    --primary: 36 10% 60%;
-    --primary-foreground: 30 8% 10%;
+    --primary: 30 12% 22%;
+    --primary-foreground: 36 30% 96%;
 
-    --secondary: 36 12% 80%;
-    --secondary-foreground: 30 8% 10%;
+    --secondary: 36 18% 86%;
+    --secondary-foreground: 30 12% 18%;
 
-    --muted: 30 6% 18%;
-    --muted-foreground: 36 8% 72%;
+    --muted: 36 18% 90%;
+    --muted-foreground: 30 8% 40%;
 
-    --accent: 36 10% 60%;
-    --accent-foreground: 30 8% 10%;
+    --accent: 30 14% 35%;
+    --accent-foreground: 36 30% 96%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 40% 98%;
 
-    --border: 36 8% 32%;
-    --input: 36 8% 32%;
-    --ring: 36 10% 60%;
+    --border: 30 10% 80%;
+    --input: 30 10% 80%;
+    --ring: 30 14% 35%;
 
     --radius: 0.5rem;
 
