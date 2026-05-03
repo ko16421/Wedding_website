@@ -79,8 +79,8 @@ const ScheduleSection = () => {
           transition={{ duration: 0.7 }}
           className="mt-16 rounded-lg p-8 text-center bg-muted border border-border"
         >
-          <div className="w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4 bg-card">
-            <Palette className="w-5 h-5 text-background" />
+          <div className="w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4 bg-primary">
+            <Palette className="w-5 h-5 text-primary-foreground" />
           </div>
           <h3 className="font-display text-xl italic text-foreground mb-3">
             Dress Code & Colour Theme
