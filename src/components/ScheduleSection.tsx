@@ -59,7 +59,7 @@ const ScheduleSection = () => {
               }`}
             >
               <div className={`w-1/2 ${i % 2 === 0 ? "text-right pr-8" : "text-left pl-8"}`}>
-                <p className="text-sm tracking-[0.2em] uppercase text-[#cfcdba] font-body">
+                <p className="text-sm tracking-[0.2em] uppercase text-foreground/60 font-body">
                   {item.time}
                 </p>
                 <p className="font-display text-lg italic text-foreground">{item.event}</p>
