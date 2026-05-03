@@ -6,6 +6,7 @@ import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { toast } from "sonner";
 import SectionDivider from "./SectionDivider";
+import { supabase } from "@/integrations/supabase/client";
 
 const STARTERS = [
   "Chicken liver pâté with onion jam, soft herb salad, ciabatta bread",
@@ -38,12 +39,27 @@ const RsvpSection = () => {
     message: "",
   });
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const [submitting, setSubmitting] = useState(false);
+
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    toast.success("Thank you for your RSVP!", {
-      description: "We've received your response and can't wait to celebrate with you.",
-    });
-    setFormData({ name: "", email: "", attending: "", starter: "", main: "", dessert: "", dietary: "", parking: "", message: "" });
+    if (submitting) return;
+    setSubmitting(true);
+    try {
+      const { error } = await supabase.functions.invoke("submit-rsvp", { body: formData });
+      if (error) throw error;
+      toast.success("Thank you for your RSVP!", {
+        description: "We've received your response and can't wait to celebrate with you.",
+      });
+      setFormData({ name: "", email: "", attending: "", starter: "", main: "", dessert: "", dietary: "", parking: "", message: "" });
+    } catch (err) {
+      console.error(err);
+      toast.error("Something went wrong", {
+        description: "Please try again, or contact us directly if the issue persists.",
+      });
+    } finally {
+      setSubmitting(false);
+    }
   };
 
   const update = (field: string, value: string) =>
