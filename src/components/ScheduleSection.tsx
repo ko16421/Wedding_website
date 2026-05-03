@@ -36,7 +36,7 @@ const ScheduleSection = () => {
           transition={{ duration: 0.7 }}
           className="text-center mb-16"
         >
-          <h2 className="text-4xl md:text-5xl font-display italic text-card mb-4 drop-shadow-[0_2px_12px_rgba(0,0,0,0.4)]">
+          <h2 className="text-4xl md:text-5xl font-display italic text-foreground mb-4">
             Our Day
           </h2>
           <p className="text-foreground/70 font-body tracking-[0.2em] uppercase text-sm">
