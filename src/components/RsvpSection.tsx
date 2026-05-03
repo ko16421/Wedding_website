@@ -220,9 +220,10 @@ const RsvpSection = () => {
 
           <Button
             type="submit"
+            disabled={submitting}
             className="w-full bg-primary text-primary-foreground hover:bg-primary/90 font-body tracking-[0.2em] uppercase text-sm py-6"
           >
-            Send RSVP
+            {submitting ? "Sending..." : "Send RSVP"}
           </Button>
         </motion.form>
       </div>
