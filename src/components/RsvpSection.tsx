@@ -60,7 +60,7 @@ const RsvpSection = () => {
             onClick={() => update(field, opt)}
             className={`py-3 px-4 rounded-md border text-sm font-body text-left transition-all duration-300 ${
               formData[field] === opt
-                ? "border-background bg-primary text-primary-foreground"
+                ? "border-primary bg-primary text-primary-foreground"
                 : "border-primary/30 bg-transparent text-card-foreground/70 hover:border-primary/60"
             }`}
           >
@@ -130,7 +130,7 @@ const RsvpSection = () => {
                   onClick={() => update("attending", opt)}
                   className={`flex-1 py-3 px-4 rounded-md border text-sm font-body transition-all duration-300 ${
                     formData.attending === opt
-                      ? "border-background bg-primary text-primary-foreground"
+                      ? "border-primary bg-primary text-primary-foreground"
                       : "border-primary/30 bg-transparent text-card-foreground/70 hover:border-primary/60"
                   }`}
                 >
@@ -179,7 +179,7 @@ const RsvpSection = () => {
                       onClick={() => update("parking", opt)}
                       className={`flex-1 py-3 px-4 rounded-md border text-sm font-body transition-all duration-300 ${
                         formData.parking === opt
-                          ? "border-background bg-primary text-primary-foreground"
+                          ? "border-primary bg-primary text-primary-foreground"
                           : "border-primary/30 bg-transparent text-card-foreground/70 hover:border-primary/60"
                       }`}
                     >
