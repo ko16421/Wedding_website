@@ -19,7 +19,7 @@ const VenueSection = () => {
           variants={fadeIn}
           className="text-center mb-16"
         >
-          <h2 className="text-4xl md:text-5xl font-display italic text-card mb-4 drop-shadow-[0_2px_12px_rgba(0,0,0,0.4)]">
+          <h2 className="text-4xl md:text-5xl font-display italic text-foreground mb-4">
             The Venues
           </h2>
           <p className="text-foreground/70 font-body tracking-[0.2em] uppercase text-sm">
@@ -35,8 +35,8 @@ const VenueSection = () => {
             variants={fadeIn}
             className="bg-card rounded-lg p-8 border border-border text-center"
           >
-            <div className="w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4 bg-background/10">
-              <MapPin className="w-5 h-5 text-background" />
+            <div className="w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4 bg-primary">
+              <MapPin className="w-5 h-5 text-primary-foreground" />
             </div>
             <h3 className="font-display text-2xl italic text-card-foreground mb-2">Ceremony</h3>
             <p className="text-card-foreground/80 font-body leading-relaxed">
@@ -55,8 +55,8 @@ const VenueSection = () => {
             variants={{ ...fadeIn, visible: { ...fadeIn.visible, transition: { duration: 0.7, delay: 0.2 } } }}
             className="bg-card rounded-lg p-8 border border-border text-center"
           >
-            <div className="w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4 bg-background/10">
-              <MapPin className="w-5 h-5 text-background" />
+            <div className="w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4 bg-primary">
+              <MapPin className="w-5 h-5 text-primary-foreground" />
             </div>
             <h3 className="font-display text-2xl italic text-card-foreground mb-2">Reception</h3>
             <p className="text-card-foreground/80 font-body leading-relaxed">
@@ -77,8 +77,8 @@ const VenueSection = () => {
             variants={fadeIn}
             className="bg-card rounded-lg p-8 border border-border text-center"
           >
-            <div className="w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4 bg-background/10">
-              <Car className="w-5 h-5 text-background" />
+            <div className="w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4 bg-primary">
+              <Car className="w-5 h-5 text-primary-foreground" />
             </div>
             <h3 className="font-display text-2xl italic text-card-foreground mb-2">Parking</h3>
             <p className="text-card-foreground/80 font-body leading-relaxed">
@@ -95,8 +95,8 @@ const VenueSection = () => {
             variants={fadeIn}
             className="bg-card rounded-lg p-8 border border-border text-center"
           >
-            <div className="w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4 bg-background/10">
-              <BedDouble className="w-5 h-5 text-background" />
+            <div className="w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4 bg-primary">
+              <BedDouble className="w-5 h-5 text-primary-foreground" />
             </div>
             <h3 className="font-display text-2xl italic text-card-foreground mb-2">Accommodation</h3>
             <p className="text-card-foreground/80 font-body leading-relaxed">
