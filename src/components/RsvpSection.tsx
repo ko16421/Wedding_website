@@ -61,7 +61,7 @@ const RsvpSection = () => {
             className={`py-3 px-4 rounded-md border text-sm font-body text-left transition-all duration-300 ${
               formData[field] === opt
                 ? "border-background bg-primary text-primary-foreground"
-                : "border-background/30 bg-transparent text-card-foreground/70 hover:border-background/60"
+                : "border-primary/30 bg-transparent text-card-foreground/70 hover:border-primary/60"
             }`}
           >
             {opt}
@@ -131,7 +131,7 @@ const RsvpSection = () => {
                   className={`flex-1 py-3 px-4 rounded-md border text-sm font-body transition-all duration-300 ${
                     formData.attending === opt
                       ? "border-background bg-primary text-primary-foreground"
-                      : "border-background/30 bg-transparent text-card-foreground/70 hover:border-background/60"
+                      : "border-primary/30 bg-transparent text-card-foreground/70 hover:border-primary/60"
                   }`}
                 >
                   {opt}
@@ -180,7 +180,7 @@ const RsvpSection = () => {
                       className={`flex-1 py-3 px-4 rounded-md border text-sm font-body transition-all duration-300 ${
                         formData.parking === opt
                           ? "border-background bg-primary text-primary-foreground"
-                          : "border-background/30 bg-transparent text-card-foreground/70 hover:border-background/60"
+                          : "border-primary/30 bg-transparent text-card-foreground/70 hover:border-primary/60"
                       }`}
                     >
                       {opt}
@@ -204,7 +204,7 @@ const RsvpSection = () => {
 
           <Button
             type="submit"
-            className="w-full bg-background text-foreground hover:bg-background/90 font-body tracking-[0.2em] uppercase text-sm py-6"
+            className="w-full bg-primary text-primary-foreground hover:bg-primary/90 font-body tracking-[0.2em] uppercase text-sm py-6"
           >
             Send RSVP
           </Button>
