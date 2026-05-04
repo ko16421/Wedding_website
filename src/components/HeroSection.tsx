@@ -20,12 +20,12 @@ const HeroSection = () => {
         initial={{ opacity: 0, scale: 0.98 }}
         animate={{ opacity: 1, scale: 1 }}
         transition={{ duration: 1.2, delay: 0.2 }}
-        className="relative w-full flex justify-center my-8 md:my-12"
+        className="relative w-full flex justify-center my-8 md:my-12 px-[100px]"
       >
         <img
           src={heroBg}
           alt="Kate and Paurakh holding hands by an illuminated fountain at night"
-          className="w-full max-w-[1400px] h-auto object-contain"
+          className="w-full h-auto object-contain"
           width={1920}
           height={1080}
         />
