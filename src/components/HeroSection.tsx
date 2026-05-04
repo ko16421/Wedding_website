@@ -20,7 +20,7 @@ const HeroSection = () => {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, delay: 0.1 }}
-          className="text-sm md:text-base lg:text-lg tracking-[0.3em] uppercase font-body text-white/90 drop-shadow-[0_2px_12px_rgba(0,0,0,0.5)]"
+          className="text-sm lg:text-lg tracking-[0.3em] uppercase font-body text-white/90 drop-shadow-[0_2px_12px_rgba(0,0,0,0.5)] md:text-xl my-[100px] font-medium"
         >
           Celebrating the marriage of
         </motion.p>
