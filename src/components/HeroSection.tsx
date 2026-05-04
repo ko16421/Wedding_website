@@ -3,7 +3,7 @@ import heroBg from "@/assets/site-bg.jpg";
 
 const HeroSection = () => {
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
+    <section className="relative min-h-screen flex items-end justify-center overflow-hidden pb-16 md:pb-24">
       <img
         src={heroBg}
         alt="Kate and Paurakh holding hands by an illuminated fountain at night"
