@@ -3,51 +3,53 @@ import heroBg from "@/assets/site-bg.jpg";
 
 const HeroSection = () => {
   return (
-    <section className="relative min-h-screen flex items-end justify-center overflow-hidden pb-16 md:pb-24">
-      <img
-        src={heroBg}
-        alt="Kate and Paurakh holding hands by an illuminated fountain at night"
-        className="absolute inset-0 w-full h-full object-cover"
-        width={1920}
-        height={1080}
-      />
-      {/* Cinematic gradient overlay for legibility */}
-      <div className="absolute inset-0 bg-gradient-to-b from-black/50 via-black/30 to-black/70" />
-      <div className="absolute inset-0 bg-gradient-to-t from-background/40 to-transparent" />
+    <section className="relative min-h-screen w-full flex flex-col overflow-hidden bg-background">
+      {/* Image area - shows the full photo zoomed out */}
+      <div className="relative w-full flex-1 min-h-[55vh] md:min-h-[60vh]">
+        <img
+          src={heroBg}
+          alt="Kate and Paurakh holding hands by an illuminated fountain at night"
+          className="absolute inset-0 w-full h-full object-contain object-center"
+          width={1920}
+          height={1080}
+        />
+        {/* Subtle gradient at the bottom edge so it blends into the text area */}
+        <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-b from-transparent to-background pointer-events-none" />
+      </div>
 
-      <div className="relative z-10 text-center px-8 md:px-16 w-full max-w-[1600px]">
+      {/* Text area - sits below the faces, never covers them */}
+      <div className="relative z-10 text-center px-6 md:px-16 w-full max-w-[1600px] mx-auto py-10 md:py-14">
         <motion.p
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, delay: 0.1 }}
-          className="text-sm lg:text-lg tracking-[0.3em] uppercase text-white/90 drop-shadow-[0_2px_12px_rgba(0,0,0,0.5)] font-serif font-normal pt-[10px] pr-0 pl-0 md:text-xl px-[10px] mb-[300px] pb-[10px] mx-[50px] my-[200px]"
+          className="text-sm md:text-lg tracking-[0.3em] uppercase font-serif font-normal text-foreground/80 mb-6 md:mb-8"
         >
           Celebrating the marriage of
         </motion.p>
+
         <motion.h1
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1.2, delay: 0.3 }}
-          className="text-6xl md:text-8xl lg:text-[9rem] font-display italic leading-[0.95] drop-shadow-[0_4px_24px_rgba(0,0,0,0.5)] flex items-center justify-center flex-wrap gap-4 md:gap-8 text-justify mx-0 px-0 py-[50px] text-card my-0"
+          className="font-display italic leading-[0.95] flex items-center justify-center flex-wrap gap-4 md:gap-8 text-foreground"
         >
-          <span className="text-7xl text-left mx-0 px-[30px] text-card">Kate</span>
-          <span className="text-5xl md:text-7xl text-white/80 mx-[40px]">
-            &amp;
-          </span>
-          <span className="text-7xl text-right mx-0">Paurakh</span>
+          <span className="text-6xl md:text-8xl lg:text-[8rem]">Kate</span>
+          <span className="text-5xl md:text-7xl lg:text-[6rem] text-foreground/70">&amp;</span>
+          <span className="text-6xl md:text-8xl lg:text-[8rem]">Paurakh</span>
         </motion.h1>
 
         <motion.div
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 1, delay: 1.2 }}
-          className="mt-32 gap-[15px] flex-col py-0 flex items-center justify-center my-0 md:mt-[100px] mb-[200px]"
+          className="flex flex-col items-center justify-center gap-3 mt-8 md:mt-10"
         >
-          <div className="w-px h-12 bg-white/50" />
-          <p className="text-sm md:text-base tracking-[0.3em] uppercase font-body text-white/90">
+          <div className="w-px h-10 bg-foreground/40" />
+          <p className="text-sm md:text-base tracking-[0.3em] uppercase font-body text-foreground/80">
             21 · 06 · 2026
           </p>
-          <p className="font-display italic text-lg md:text-xl text-white/80">
+          <p className="font-display italic text-lg md:text-xl text-foreground/70">
             York House
           </p>
         </motion.div>
