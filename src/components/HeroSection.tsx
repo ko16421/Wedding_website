@@ -20,7 +20,7 @@ const HeroSection = () => {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, delay: 0.1 }}
-          className="text-sm lg:text-lg tracking-[0.3em] uppercase font-body text-white/90 drop-shadow-[0_2px_12px_rgba(0,0,0,0.5)] md:text-xl my-[100px] font-medium"
+          className="text-sm lg:text-lg tracking-[0.3em] uppercase text-white/90 drop-shadow-[0_2px_12px_rgba(0,0,0,0.5)] font-serif font-normal pt-[10px] pb-[100px] pr-0 pl-0 my-[200px] md:text-xl px-[10px] mx-[100px] mb-[300px]"
         >
           Celebrating the marriage of
         </motion.p>
@@ -28,7 +28,7 @@ const HeroSection = () => {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1.2, delay: 0.3 }}
-          className="text-6xl md:text-8xl lg:text-[9rem] font-display italic leading-[0.95] drop-shadow-[0_4px_24px_rgba(0,0,0,0.5)] flex items-center justify-center flex-wrap gap-4 md:gap-8 text-justify mx-0 px-0 py-[50px] my-[100px] text-card"
+          className="text-6xl md:text-8xl lg:text-[9rem] font-display italic leading-[0.95] drop-shadow-[0_4px_24px_rgba(0,0,0,0.5)] flex items-center justify-center flex-wrap gap-4 md:gap-8 text-justify mx-0 px-0 py-[50px] my-[100px] text-card mb-[100px] mt-[500px]"
         >
           <span className="text-7xl text-left mx-0 px-[30px] text-card">Kate</span>
           <span className="text-5xl md:text-7xl text-white/80 mx-[40px]">
@@ -41,7 +41,7 @@ const HeroSection = () => {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 1, delay: 1.2 }}
-          className="mt-32 md:mt-48 items-center justify-end gap-[15px] flex flex-col my-0 py-0"
+          className="mt-32 gap-[15px] flex-col py-0 flex items-center justify-center my-0 md:mt-[100px] mb-[200px]"
         >
           <div className="w-px h-12 bg-white/50" />
           <p className="text-sm md:text-base tracking-[0.3em] uppercase font-body text-white/90">
