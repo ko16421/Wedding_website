@@ -13,9 +13,20 @@ const HeroSection = () => {
         >
           Celebrating the marriage of
         </motion.p>
+
+        <motion.h1
+          initial={{ opacity: 0, y: 30 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 1.2, delay: 0.3 }}
+          className="font-display italic leading-[0.95] flex items-center justify-center flex-wrap gap-4 md:gap-8 text-foreground mt-8 md:mt-10"
+        >
+          <span className="text-6xl md:text-8xl lg:text-[8rem]">Kate</span>
+          <span className="text-5xl md:text-7xl lg:text-[6rem] text-foreground/70">&amp;</span>
+          <span className="text-6xl md:text-8xl lg:text-[8rem]">Paurakh</span>
+        </motion.h1>
       </div>
 
-      {/* Image between the intro line and the names */}
+      {/* Image below the names */}
       <motion.div
         initial={{ opacity: 0, scale: 0.98 }}
         animate={{ opacity: 1, scale: 1 }}
@@ -32,22 +43,11 @@ const HeroSection = () => {
       </motion.div>
 
       <div className="relative z-10 text-center px-6 md:px-16 w-full max-w-[1600px] mx-auto pb-12 md:pb-16">
-        <motion.h1
-          initial={{ opacity: 0, y: 30 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 1.2, delay: 0.3 }}
-          className="font-display italic leading-[0.95] flex items-center justify-center flex-wrap gap-4 md:gap-8 text-foreground"
-        >
-          <span className="text-6xl md:text-8xl lg:text-[8rem]">Kate</span>
-          <span className="text-5xl md:text-7xl lg:text-[6rem] text-foreground/70">&amp;</span>
-          <span className="text-6xl md:text-8xl lg:text-[8rem]">Paurakh</span>
-        </motion.h1>
-
         <motion.div
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 1, delay: 1.2 }}
-          className="flex flex-col items-center justify-center gap-3 mt-8 md:mt-10"
+          className="flex flex-col items-center justify-center gap-3"
         >
           <div className="w-px h-10 bg-foreground/40" />
           <p className="text-sm md:text-base tracking-[0.3em] uppercase font-body text-foreground/80">
