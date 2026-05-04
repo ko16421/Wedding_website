@@ -16,6 +16,14 @@ const HeroSection = () => {
       <div className="absolute inset-0 bg-gradient-to-t from-background/40 to-transparent" />
 
       <div className="relative z-10 text-center px-8 md:px-16 w-full max-w-[1600px]">
+        <motion.p
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 1, delay: 0.1 }}
+          className="text-sm md:text-base lg:text-lg tracking-[0.3em] uppercase font-body text-white/90 drop-shadow-[0_2px_12px_rgba(0,0,0,0.5)]"
+        >
+          Celebrating the marriage of
+        </motion.p>
         <motion.h1
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
