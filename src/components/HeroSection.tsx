@@ -37,7 +37,7 @@ const HeroSection = () => {
             transition={{ duration: 1.2, delay: 0.5 }}
             className="absolute top-[6%] left-0 right-0 font-display italic leading-[0.95] flex items-center justify-center flex-wrap gap-4 md:gap-8 text-white [text-shadow:_0_4px_24px_rgba(0,0,0,0.85),_0_2px_8px_rgba(0,0,0,0.7),_0_0_40px_rgba(0,0,0,0.5)]"
           >
-            <span className="text-7xl md:text-9xl lg:text-[10rem]">Kate</span>
+            <span className="text-7xl lg:text-[10rem] md:text-7xl pr-[30px]">Kate</span>
             <span className="text-6xl md:text-8xl lg:text-[7rem] text-white/80">&amp;</span>
             <span className="text-7xl md:text-9xl lg:text-[10rem]">Paurakh</span>
           </motion.h1>
