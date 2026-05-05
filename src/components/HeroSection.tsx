@@ -14,32 +14,34 @@ const HeroSection = () => {
           Celebrating the marriage of
         </motion.p>
 
-        <motion.h1
-          initial={{ opacity: 0, y: 30 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 1.2, delay: 0.3 }}
-          className="font-display italic leading-[0.95] flex items-center justify-center flex-wrap gap-4 md:gap-8 text-foreground mt-8 md:mt-10"
-        >
-          <span className="text-6xl md:text-8xl lg:text-[8rem]">Kate</span>
-          <span className="text-5xl md:text-7xl lg:text-[6rem] text-foreground/70">&amp;</span>
-          <span className="text-6xl md:text-8xl lg:text-[8rem]">Paurakh</span>
-        </motion.h1>
       </div>
 
-      {/* Image below the names */}
+      {/* Image with names overlaid on the trees */}
       <motion.div
         initial={{ opacity: 0, scale: 0.98 }}
         animate={{ opacity: 1, scale: 1 }}
         transition={{ duration: 1.2, delay: 0.2 }}
         className="relative w-full flex justify-center my-8 md:my-12 px-[100px]"
       >
-        <img
-          src={heroBg}
-          alt="Kate and Paurakh holding hands by an illuminated fountain at night"
-          className="w-full h-auto object-contain"
-          width={1920}
-          height={1080}
-        />
+        <div className="relative w-full">
+          <img
+            src={heroBg}
+            alt="Kate and Paurakh holding hands by an illuminated fountain at night"
+            className="w-full h-auto object-contain"
+            width={1920}
+            height={1080}
+          />
+          <motion.h1
+            initial={{ opacity: 0, y: 30 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 1.2, delay: 0.5 }}
+            className="absolute top-[6%] left-0 right-0 font-display italic leading-[0.95] flex items-center justify-center flex-wrap gap-4 md:gap-8 text-white drop-shadow-[0_4px_20px_rgba(0,0,0,0.6)]"
+          >
+            <span className="text-5xl md:text-7xl lg:text-[7rem]">Kate</span>
+            <span className="text-4xl md:text-6xl lg:text-[5rem] text-white/80">&amp;</span>
+            <span className="text-5xl md:text-7xl lg:text-[7rem]">Paurakh</span>
+          </motion.h1>
+        </div>
       </motion.div>
 
       <div className="relative z-10 text-center px-6 md:px-16 w-full max-w-[1600px] mx-auto pb-12 md:pb-16">
