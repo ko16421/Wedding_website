@@ -35,11 +35,11 @@ const HeroSection = () => {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1.2, delay: 0.5 }}
-            className="absolute top-[6%] left-0 right-0 font-display italic leading-[0.95] flex items-center justify-center flex-wrap gap-4 md:gap-8 text-white drop-shadow-[0_4px_20px_rgba(0,0,0,0.6)]"
+            className="absolute top-[6%] left-0 right-0 font-display italic leading-[0.95] flex items-center justify-center flex-wrap gap-4 md:gap-8 text-white [text-shadow:_0_4px_24px_rgba(0,0,0,0.85),_0_2px_8px_rgba(0,0,0,0.7),_0_0_40px_rgba(0,0,0,0.5)]"
           >
-            <span className="text-5xl md:text-7xl lg:text-[7rem]">Kate</span>
-            <span className="text-4xl md:text-6xl lg:text-[5rem] text-white/80">&amp;</span>
-            <span className="text-5xl md:text-7xl lg:text-[7rem]">Paurakh</span>
+            <span className="text-7xl md:text-9xl lg:text-[10rem]">Kate</span>
+            <span className="text-6xl md:text-8xl lg:text-[7rem] text-white/80">&amp;</span>
+            <span className="text-7xl md:text-9xl lg:text-[10rem]">Paurakh</span>
           </motion.h1>
         </div>
       </motion.div>
