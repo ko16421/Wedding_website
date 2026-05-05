@@ -14,7 +14,48 @@ export type Database = {
   }
   public: {
     Tables: {
-      [_ in never]: never
+      rsvps: {
+        Row: {
+          attending: string
+          created_at: string
+          dessert: string | null
+          dietary: string | null
+          email: string
+          id: string
+          main: string | null
+          message: string | null
+          name: string
+          parking: string | null
+          starter: string | null
+        }
+        Insert: {
+          attending: string
+          created_at?: string
+          dessert?: string | null
+          dietary?: string | null
+          email: string
+          id?: string
+          main?: string | null
+          message?: string | null
+          name: string
+          parking?: string | null
+          starter?: string | null
+        }
+        Update: {
+          attending?: string
+          created_at?: string
+          dessert?: string | null
+          dietary?: string | null
+          email?: string
+          id?: string
+          main?: string | null
+          message?: string | null
+          name?: string
+          parking?: string | null
+          starter?: string | null
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never
