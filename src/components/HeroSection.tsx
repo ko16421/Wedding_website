@@ -35,7 +35,7 @@ const HeroSection = () => {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1.2, delay: 0.5 }}
-            className="absolute top-[28%] left-0 right-0 font-display italic leading-[0.95] flex items-center justify-center flex-wrap gap-4 md:gap-8 text-white [text-shadow:_0_4px_24px_rgba(0,0,0,0.85),_0_2px_8px_rgba(0,0,0,0.7),_0_0_40px_rgba(0,0,0,0.5)] text-base"
+            className="absolute top-[10%] left-0 right-0 font-display italic leading-[0.95] flex items-center justify-center flex-wrap gap-4 md:gap-8 text-white [text-shadow:_0_4px_24px_rgba(0,0,0,0.85),_0_2px_8px_rgba(0,0,0,0.7),_0_0_40px_rgba(0,0,0,0.5)] text-base"
           >
             <span className="text-7xl lg:text-[10rem] md:text-7xl pr-0 pl-[30px] my-0">Kate</span>
             <span className="text-6xl md:text-8xl lg:text-[7rem] text-white/80">&amp;</span>
